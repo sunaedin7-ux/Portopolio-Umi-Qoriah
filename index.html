@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umi Qoriah - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">UMI QORIAH</div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">Tentang</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Proyek</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Background 3D -->
+    <div class="background-3d"></div>
+    <canvas id="canvas-bg"></canvas>
+
+    <!-- Home Section -->
+    <section id="home" class="section hero">
+        <div class="hero-content">
+            <h1 class="typing-text">Umi Qoriah</h1>
+            <p class="subtitle">Mahasiswa Universitas Komputama</p>
+            <p class="description">Spesialis Jaringan Komputer & Networking</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+                <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">Tentang Saya</h2>
+            <div class="about-content">
+                <div class="about-card glass-card">
+                    <h3>Profil</h3>
+                    <p>Saya adalah mahasiswa Universitas Komputama dengan fokus pada Jaringan Komputer dan Networking. Memiliki passion yang tinggi dalam mempelajari infrastruktur jaringan, keamanan siber, dan sistem operasi Linux.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <h3>Pendidikan</h3>
+                    <p><strong>Universitas Komputama</strong><br>Program Studi: Jaringan Komputer<br>Tingkat: Semester 2 (2 SI A)<br>Fokus: Infrastructure & Networking</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Keahlian</h2>
+            <div class="skills-grid">
+                <div class="skill-card glass-card">
+                    <div class="skill-icon">🌐</div>
+                    <h3>Jaringan Komputer</h3>
+                    <p>TCP/IP, OSI Model, Routing, Switching, dan konfigurasi jaringan</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 85%"></div>
+                    </div>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon">📡</div>
+                    <h3>Networking</h3>
+                    <p>LAN, WAN, VLAN, Firewall, dan Network Administration</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 80%"></div>
+                    </div>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon">🐧</div>
+                    <h3>Linux</h3>
+                    <p>Ubuntu, CentOS, Shell Scripting, dan Server Management</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 75%"></div>
+                    </div>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon">📐</div>
+                    <h3>Kalkulus</h3>
+                    <p>Analisis Matematika, Integral, dan Diferensial</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 70%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Proyek</h2>
+            <div class="projects-grid">
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <h3>Konfigurasi Jaringan LAN</h3>
+                        <span class="project-tag">Networking</span>
+                    </div>
+                    <p>Implementasi topologi star dengan 5 komputer menggunakan Cisco Packet Tracer</p>
+                    <div class="project-skills">
+                        <span class="tech-tag">Cisco</span>
+                        <span class="tech-tag">LAN</span>
+                    </div>
+                </div>
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <h3>Linux Server Setup</h3>
+                        <span class="project-tag">Linux</span>
+                    </div>
+                    <p>Konfigurasi Web Server Apache dan Database MySQL di Ubuntu Server</p>
+                    <div class="project-skills">
+                        <span class="tech-tag">Ubuntu</span>
+                        <span class="tech-tag">Apache</span>
+                        <span class="tech-tag">MySQL</span>
+                    </div>
+                </div>
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <h3>Simulasi VLAN</h3>
+                        <span class="project-tag">Jaringan</span>
+                    </div>
+                    <p>Implementasi Virtual LAN untuk segregasi jaringan departemen</p>
+                    <div class="project-skills">
+                        <span class="tech-tag">VLAN</span>
+                        <span class="tech-tag">Switch</span>
+                    </div>
+                </div>
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <h3>Analisis Protokol Network</h3>
+                        <span class="project-tag">Networking</span>
+                    </div>
+                    <p>Packet sniffing dan analisis traffic menggunakan Wireshark</p>
+                    <div class="project-skills">
+                        <span class="tech-tag">Wireshark</span>
+                        <span class="tech-tag">Protocol</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Hubungi Saya</h2>
+            <div class="contact-container">
+                <div class="contact-info glass-card">
+                    <h3>Informasi Kontak</h3>
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <p class="contact-label">Email</p>
+                            <p class="contact-value">umi.qoriah@komputama.ac.id</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <p class="contact-label">Lokasi</p>
+                            <p class="contact-value">Universitas Komputama</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">💼</span>
+                        <div>
+                            <p class="contact-label">LinkedIn</p>
+                            <p class="contact-value">linkedin.com/in/umiqoriah</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🖥️</span>
+                        <div>
+                            <p class="contact-label">GitHub</p>
+                            <p class="contact-value">github.com/umiqoriah</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form glass-card">
+                    <h3>Kirim Pesan</h3>
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Nama Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Pesan Anda" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Umi Qoriah - Universitas Komputama. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
